@@ -12,13 +12,17 @@
 ---
 
 ### About Me
+- **Outside of Work** — Niño strives to maintain a disciplined reading habit centered on long-form technical and classical literature, with interests not limited to the following:
 
-- **Currently Data Analyst / SQL Developer at JIMAC Incorporated** — Handling database systems, resolving data discrepancies, and building sales forecasting pipelines.
-- **B.S. in Computer Engineering** graduate from Cebu Institute of Technology - University (CIT-U), currently preparing for graduate study in Computer Science or Computer Engineering while reading foundational technical literature and publishing blog posts.
-- **Outside of Work** — Maintaining a disciplined reading habit centered on long-form technical and classical literature, with interests spanning AI/ML Engineering, History, Learning Languages (Arabic, Español, Bahasa Indonesia, etc.), Martial Arts (BJJ, Wrestling, Judo, Boxing), Religion, Psychology, Neuroscience, and Biographies.
+- AI/ML Engineering
+- Learning Languages (Arabic, Español, Bahasa Indonesia, etc.)
+- Martial Arts (BJJ, Wrestling, Judo, Boxing)
+- History, Religion, Psychology, Neuroscience, and Biographies.
+
+- 
 - Based in Pasay City / Cebu, Philippines.
 
-> “Books to me are better than the palaces of kings.”  
+> “Books to me are better than the palaces of kings.” 🌹 
 > — Al-ʿAllāmah Ḥammād al-Anṣārī (رحمه الله) *(al-Majmu' fi Tarjemah, pg. 395)*
 
 ---
