@@ -12,7 +12,7 @@
 ---
 
 ### About Me
-- **Outside of Work** — Niño strives to maintain a disciplined reading habit centered on long-form technical and classical literature, with interests not limited to the following:
+- **Outside of Work** — Niño strives to maintain a disciplined reading habit centered on long-form technical and classical literature and physical expedition, with interests not limited to the following:
 
 - AI/ML Engineering
 - Learning Languages (Arabic, Español, Bahasa Indonesia, etc.)
