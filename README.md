@@ -19,7 +19,7 @@
 - Martial Arts (BJJ, Wrestling, Judo, Boxing)
 - History, Religion, Psychology, Neuroscience, and Biographies.
 
-- 
+
 - Based in Pasay City / Cebu, Philippines.
 
 > “Books to me are better than the palaces of kings.” 🌹 
