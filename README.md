@@ -1,7 +1,7 @@
 <div align="center">
 
 # Noel Niño Olvis (Onin)
-### Full-Stack Software Engineer — AI Integration & Automation
+### Data Analyst / SQL Developer — Full-Stack & AI Integration Engineer
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-onin--portfolio.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://onin-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Noel%20Niño%20Olvis-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/noel-ni%C3%B1o-olvis-67018a299/)
@@ -13,9 +13,15 @@
 
 ### 👨‍💻 About Me
 
-- 🚀 **Currently Full-Stack Software Engineer at [Pundasyon PH](https://www.pundasyon.ph)** — Building a three-sided B2B/B2C construction materials marketplace. Architected PostGIS spatial k-NN queries (<50ms latency), an offline-first CQRS driver PWA (IndexedDB + TanStack Query), and double-entry escrow payouts.
-- 🤖 **AI Integration & Automation Specialist** — Engineering production RAG pipelines, deterministic agentic workflows (FastAPI, LangChain, n8n), and real-time streaming architectures (SSE, LiveKit WebRTC).
+- 💼 **Currently Data Analyst / SQL Developer at JIMAC Incorporated** — Handling database systems, resolving data discrepancies, and building sales forecasting pipelines.
+- 🎓 **B.S. in Computer Engineering** graduate from Cebu Institute of Technology - University (CIT-U), currently preparing for graduate study in Computer Science or Computer Engineering while reading foundational technical literature and publishing blog posts.
+- 🛠️ **Previously Full-Stack Software Engineer at [Pundasyon PH](https://www.pundasyon.ph)** — Built a three-sided B2B/B2C construction materials marketplace with PostGIS spatial k-NN queries (<50ms latency), an offline-first CQRS driver PWA (IndexedDB + TanStack Query), and double-entry escrow payouts.
+- 🤖 **AI Integration & Automation** — Engineering production RAG pipelines, deterministic agentic workflows (FastAPI, LangChain, n8n), and real-time streaming architectures (SSE, LiveKit WebRTC).
+- 📚 **Outside of Work** — Maintaining a disciplined reading habit centered on long-form technical and classical literature, with interests spanning AI/ML Engineering, History, Learning Languages (Arabic, Español, Bahasa Indonesia, etc.), Martial Arts (BJJ, Wrestling, Judo, Boxing), Religion, Psychology, Neuroscience, and Biographies.
 - 📍 Based in Pasay City / Cebu, Philippines.
+
+> “Books to me are better than the palaces of kings.” 🌹  
+> — Al-ʿAllāmah Ḥammād al-Anṣārī (رحمه الله) *(al-Majmu' fi Tarjemah, pg. 395)*[cite: 1]
 
 ---
 
@@ -55,7 +61,7 @@
 * Proactively refactored a monolithic backend into 4 Domain-Driven Design (DDD) packages within a Turborepo monorepo, cutting module coupling by ~40%.
 * Designed PostGIS spatial queries reducing fleet routing checks to <50ms.
 * Implemented PayMongo escrow automation with double-entry ledgers and strict row-level security (RLS).
-  
+
 ---
 
 ### 📈 GitHub Overview
