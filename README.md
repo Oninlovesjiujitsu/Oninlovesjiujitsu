@@ -11,21 +11,19 @@
 
 ---
 
-### 👨‍💻 About Me
+### About Me
 
-- 💼 **Currently Data Analyst / SQL Developer at JIMAC Incorporated** — Handling database systems, resolving data discrepancies, and building sales forecasting pipelines.
-- 🎓 **B.S. in Computer Engineering** graduate from Cebu Institute of Technology - University (CIT-U), currently preparing for graduate study in Computer Science or Computer Engineering while reading foundational technical literature and publishing blog posts.
-- 🛠️ **Previously Full-Stack Software Engineer at [Pundasyon PH](https://www.pundasyon.ph)** — Built a three-sided B2B/B2C construction materials marketplace with PostGIS spatial k-NN queries (<50ms latency), an offline-first CQRS driver PWA (IndexedDB + TanStack Query), and double-entry escrow payouts.
-- 🤖 **AI Integration & Automation** — Engineering production RAG pipelines, deterministic agentic workflows (FastAPI, LangChain, n8n), and real-time streaming architectures (SSE, LiveKit WebRTC).
-- 📚 **Outside of Work** — Maintaining a disciplined reading habit centered on long-form technical and classical literature, with interests spanning AI/ML Engineering, History, Learning Languages (Arabic, Español, Bahasa Indonesia, etc.), Martial Arts (BJJ, Wrestling, Judo, Boxing), Religion, Psychology, Neuroscience, and Biographies.
-- 📍 Based in Pasay City / Cebu, Philippines.
+- **Currently Data Analyst / SQL Developer at JIMAC Incorporated** — Handling database systems, resolving data discrepancies, and building sales forecasting pipelines.
+- **B.S. in Computer Engineering** graduate from Cebu Institute of Technology - University (CIT-U), currently preparing for graduate study in Computer Science or Computer Engineering while reading foundational technical literature and publishing blog posts.
+- **Outside of Work** — Maintaining a disciplined reading habit centered on long-form technical and classical literature, with interests spanning AI/ML Engineering, History, Learning Languages (Arabic, Español, Bahasa Indonesia, etc.), Martial Arts (BJJ, Wrestling, Judo, Boxing), Religion, Psychology, Neuroscience, and Biographies.
+- Based in Pasay City / Cebu, Philippines.
 
-> “Books to me are better than the palaces of kings.” 🌹  
-> — Al-ʿAllāmah Ḥammād al-Anṣārī (رحمه الله) *(al-Majmu' fi Tarjemah, pg. 395)*[cite: 1]
+> “Books to me are better than the palaces of kings.”  
+> — Al-ʿAllāmah Ḥammād al-Anṣārī (رحمه الله) *(al-Majmu' fi Tarjemah, pg. 395)*
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 <p align="left">
   <!-- Core Languages & Frameworks -->
@@ -54,9 +52,9 @@
 
 ---
 
-### 📌 Featured Work & Systems
+### Featured Work & Systems
 
-#### 🏢 [Pundasyon PH](https://www.pundasyon.ph) *(Production)*
+#### [Pundasyon PH](https://www.pundasyon.ph) *(Production)*
 *A three-sided B2B/B2C marketplace connecting buyers, quarries, and logistics fleets.*
 * Proactively refactored a monolithic backend into 4 Domain-Driven Design (DDD) packages within a Turborepo monorepo, cutting module coupling by ~40%.
 * Designed PostGIS spatial queries reducing fleet routing checks to <50ms.
@@ -64,7 +62,7 @@
 
 ---
 
-### 📈 GitHub Overview
+### GitHub Overview
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Oninlovesjiujitsu&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Oninlovesjiujitsu&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
