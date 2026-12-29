@@ -1,6 +1,6 @@
 <div align="center">
 
-# Noel Niño Olvis (Onin)
+# Noel Niño Olvis
 ### Data Analyst / SQL Developer — Full-Stack & AI Integration Engineer
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-onin--portfolio.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://onin-portfolio.vercel.app)
