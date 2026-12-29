@@ -61,7 +61,6 @@
 
 #### [Pundasyon PH](https://www.pundasyon.ph) *(Production)*
 *A three-sided B2B/B2C marketplace connecting buyers, quarries, and logistics fleets.*
-* Proactively refactored a monolithic backend into 4 Domain-Driven Design (DDD) packages within a Turborepo monorepo, cutting module coupling by ~40%.
 * Designed PostGIS spatial queries reducing fleet routing checks to <50ms.
 * Implemented PayMongo escrow automation with double-entry ledgers and strict row-level security (RLS).
 
