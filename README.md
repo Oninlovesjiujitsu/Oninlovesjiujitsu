@@ -22,8 +22,9 @@
 
 - Based in Pasay City / Cebu, Philippines.
 
-> “Books to me are better than the palaces of kings.” 🌹 
-> — Al-ʿAllāmah Ḥammād al-Anṣārī (رحمه الله) *(al-Majmu' fi Tarjemah, pg. 395)*
+> “Books to me are better than the palaces of kings.” 🌹  
+> — Al-ʿAllāmah Ḥammād al-Anṣārī (رحمه الله)  
+> *al-Majmu' fi Tarjemah, pg. 395*[cite: 1]
 
 ---
 
